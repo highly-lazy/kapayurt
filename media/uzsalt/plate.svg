@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1a14"/>
+      <stop offset="100%" stop-color="#1a0d08"/>
+    </linearGradient>
+    <linearGradient id="plateTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc5a8"/>
+      <stop offset="40%" stop-color="#e8987a"/>
+      <stop offset="100%" stop-color="#b56a4a"/>
+    </linearGradient>
+    <linearGradient id="plateSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9a4a2a"/>
+      <stop offset="100%" stop-color="#5a2818"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgPlate)"/>
+  <!-- Soft glow -->
+  <ellipse cx="200" cy="220" rx="220" ry="80" fill="#e8987a" opacity="0.15"/>
+  <!-- Plate shadow -->
+  <ellipse cx="200" cy="305" rx="160" ry="22" fill="#000" opacity="0.5"/>
+  <!-- Side of plate -->
+  <path d="M 60 230 L 60 270 Q 60 290 100 300 L 300 300 Q 340 290 340 270 L 340 230 Z" fill="url(#plateSide)"/>
+  <!-- Top of plate (rectangular salt block) -->
+  <ellipse cx="200" cy="225" rx="140" ry="35" fill="url(#plateTop)" stroke="#7a3825" stroke-width="2"/>
+  <!-- Crystalline texture lines -->
+  <g opacity="0.35" stroke="#fff" stroke-width="0.8" fill="none">
+    <path d="M 90 218 Q 130 228 175 220"/>
+    <path d="M 140 230 L 180 222"/>
+    <path d="M 195 215 L 240 225"/>
+    <path d="M 250 220 Q 280 230 305 215"/>
+    <path d="M 110 240 Q 150 245 195 238"/>
+    <path d="M 220 240 Q 260 245 295 238"/>
+  </g>
+  <!-- Crystal shimmer dots -->
+  <g fill="#fff" opacity="0.7">
+    <circle cx="120" cy="220" r="1.5"/>
+    <circle cx="170" cy="225" r="1"/>
+    <circle cx="225" cy="218" r="1.2"/>
+    <circle cx="265" cy="225" r="1"/>
+    <circle cx="155" cy="232" r="0.8"/>
+    <circle cx="200" cy="230" r="1"/>
+    <circle cx="245" cy="232" r="0.8"/>
+    <circle cx="285" cy="222" r="0.8"/>
+  </g>
+  <!-- Some food items on plate -->
+  <ellipse cx="170" cy="218" rx="22" ry="10" fill="#3a2415" opacity="0.5"/>
+  <ellipse cx="170" cy="216" rx="20" ry="8" fill="#5a3a25" opacity="0.7"/>
+  <ellipse cx="230" cy="222" rx="18" ry="8" fill="#3a2415" opacity="0.5"/>
+  <ellipse cx="230" cy="220" rx="16" ry="6" fill="#5a3a25" opacity="0.7"/>
+  <!-- Steam / smoke -->
+  <g opacity="0.25" fill="#fff">
+    <path d="M 170 200 Q 165 180 175 165 Q 180 155 170 145" stroke="#fff" stroke-width="2" fill="none"/>
+    <path d="M 230 200 Q 235 180 225 165 Q 220 155 230 145" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+</svg>

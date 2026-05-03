@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="lampGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffd9b8" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#ff9d6e" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7a2a1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampBody" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffb89a"/>
+      <stop offset="40%" stop-color="#e88a64"/>
+      <stop offset="100%" stop-color="#9b3e26"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1410"/>
+      <stop offset="100%" stop-color="#3a2418"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a3825"/>
+      <stop offset="100%" stop-color="#3a2415"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- Glow halo -->
+  <ellipse cx="200" cy="190" rx="180" ry="160" fill="url(#lampGlow)" opacity="0.55"/>
+  <!-- Wooden base -->
+  <ellipse cx="200" cy="320" rx="85" ry="14" fill="#1a0d05" opacity="0.6"/>
+  <rect x="125" y="295" width="150" height="22" rx="4" fill="url(#wood)"/>
+  <rect x="120" y="290" width="160" height="10" rx="3" fill="#6b4528"/>
+  <!-- Salt lamp irregular crystal shape -->
+  <path d="M 145 295 
+           L 128 240 
+           L 138 195 
+           L 130 145 
+           L 152 110 
+           L 175 90 
+           L 215 85 
+           L 245 100 
+           L 268 130 
+           L 272 175 
+           L 265 220 
+           L 270 260 
+           L 258 295 Z" 
+        fill="url(#lampBody)" stroke="#5a2818" stroke-width="1.5"/>
+  <!-- Crystal facets -->
+  <path d="M 152 110 L 175 145 L 138 195 Z" fill="#ffb89a" opacity="0.35"/>
+  <path d="M 215 85 L 240 130 L 268 130 Z" fill="#ffd9b8" opacity="0.4"/>
+  <path d="M 175 145 L 220 165 L 215 220 L 152 220 Z" fill="#ff9d6e" opacity="0.25"/>
+  <path d="M 220 165 L 268 175 L 265 220 L 215 220 Z" fill="#c25a3a" opacity="0.3"/>
+  <path d="M 152 220 L 215 220 L 220 270 L 145 270 Z" fill="#7a2a1a" opacity="0.25"/>
+  <!-- Highlight -->
+  <ellipse cx="180" cy="130" rx="18" ry="32" fill="#ffe5d0" opacity="0.4" transform="rotate(-15 180 130)"/>
+  <!-- Inner glow -->
+  <ellipse cx="200" cy="180" rx="35" ry="50" fill="#ffe080" opacity="0.25"/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgCrystal" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#dde7f0"/>
+      <stop offset="60%" stop-color="#7a96b0"/>
+      <stop offset="100%" stop-color="#1a2838"/>
+    </radialGradient>
+    <linearGradient id="crystalA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#cfdde8"/>
+      <stop offset="100%" stop-color="#5a7488"/>
+    </linearGradient>
+    <linearGradient id="crystalB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f9fc"/>
+      <stop offset="100%" stop-color="#3a5468"/>
+    </linearGradient>
+    <linearGradient id="crystalC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8f0f8"/>
+      <stop offset="100%" stop-color="#7090a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgCrystal)"/>
+  <!-- Big central crystal -->
+  <polygon points="200,80 260,140 280,210 250,290 200,320 150,290 120,210 140,140" 
+           fill="url(#crystalA)" stroke="#3a5468" stroke-width="1.5" opacity="0.95"/>
+  <!-- Inner facets -->
+  <polygon points="200,80 260,140 200,200" fill="#fff" opacity="0.65"/>
+  <polygon points="260,140 280,210 200,200" fill="#cfdde8" opacity="0.7"/>
+  <polygon points="280,210 250,290 200,200" fill="#7a96b0" opacity="0.5"/>
+  <polygon points="250,290 200,320 200,200" fill="#5a7488" opacity="0.4"/>
+  <polygon points="200,320 150,290 200,200" fill="#7a96b0" opacity="0.5"/>
+  <polygon points="150,290 120,210 200,200" fill="#cfdde8" opacity="0.7"/>
+  <polygon points="120,210 140,140 200,200" fill="#fff" opacity="0.55"/>
+  <polygon points="140,140 200,80 200,200" fill="#fff" opacity="0.85"/>
+  <!-- Smaller crystals around -->
+  <polygon points="50,250 90,230 110,260 95,295 60,295" fill="url(#crystalB)" stroke="#3a5468" stroke-width="1" opacity="0.85"/>
+  <polygon points="290,260 325,235 355,265 340,300 300,300" fill="url(#crystalB)" stroke="#3a5468" stroke-width="1" opacity="0.85"/>
+  <polygon points="70,180 100,160 125,185 110,215 80,210" fill="url(#crystalC)" stroke="#3a5468" stroke-width="1" opacity="0.7"/>
+  <polygon points="290,180 320,165 345,185 330,210 305,215" fill="url(#crystalC)" stroke="#3a5468" stroke-width="1" opacity="0.7"/>
+  <!-- Specular highlights -->
+  <polygon points="170,110 195,90 200,130 180,140" fill="#fff" opacity="0.85"/>
+  <polygon points="220,135 240,125 235,160 215,165" fill="#fff" opacity="0.55"/>
+  <!-- Sparkles -->
+  <g fill="#fff" opacity="0.95">
+    <circle cx="180" cy="130" r="2"/>
+    <circle cx="245" cy="180" r="1.5"/>
+    <circle cx="155" cy="225" r="1.5"/>
+    <circle cx="225" cy="260" r="1.2"/>
+    <circle cx="80" cy="270" r="1.5"/>
+    <circle cx="320" cy="275" r="1.5"/>
+    <circle cx="100" cy="195" r="1"/>
+    <circle cx="310" cy="195" r="1"/>
+  </g>
+  <!-- Star sparkles -->
+  <g stroke="#fff" stroke-width="1.5" opacity="0.85" fill="none">
+    <line x1="195" y1="115" x2="195" y2="145"/>
+    <line x1="180" y1="130" x2="210" y2="130"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.7" fill="none">
+    <line x1="245" y1="170" x2="245" y2="190"/>
+    <line x1="235" y1="180" x2="255" y2="180"/>
+  </g>
+</svg>

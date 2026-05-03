@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="himalayanBg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#ffd0b8"/>
+      <stop offset="60%" stop-color="#e88a64"/>
+      <stop offset="100%" stop-color="#5a2818"/>
+    </radialGradient>
+    <linearGradient id="crystal1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe5d0"/>
+      <stop offset="50%" stop-color="#ffb89a"/>
+      <stop offset="100%" stop-color="#c25a3a"/>
+    </linearGradient>
+    <linearGradient id="crystal2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd0b8"/>
+      <stop offset="100%" stop-color="#9a4a2a"/>
+    </linearGradient>
+    <linearGradient id="crystal3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc5a8"/>
+      <stop offset="100%" stop-color="#7a3825"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#himalayanBg)"/>
+  <!-- Pile of crystals -->
+  <!-- Background crystals (smaller, dimmer) -->
+  <g opacity="0.7">
+    <polygon points="40,260 75,240 105,265 90,295 55,300" fill="url(#crystal3)" stroke="#5a2818" stroke-width="1"/>
+    <polygon points="290,255 325,235 360,260 345,295 310,300" fill="url(#crystal3)" stroke="#5a2818" stroke-width="1"/>
+    <polygon points="80,300 110,285 140,305 130,335 95,335" fill="url(#crystal3)" stroke="#5a2818" stroke-width="1"/>
+  </g>
+  <!-- Mid-layer crystals -->
+  <polygon points="55,220 95,195 135,210 145,260 110,275 60,265" fill="url(#crystal2)" stroke="#5a2818" stroke-width="1.2"/>
+  <polygon points="265,215 305,190 350,210 355,255 320,275 280,260" fill="url(#crystal2)" stroke="#5a2818" stroke-width="1.2"/>
+  <polygon points="170,280 215,260 260,275 265,320 220,335 175,325" fill="url(#crystal2)" stroke="#5a2818" stroke-width="1.2"/>
+  <!-- Foreground big crystals -->
+  <polygon points="120,165 175,135 220,155 235,210 200,250 145,245 110,210" fill="url(#crystal1)" stroke="#7a2a1a" stroke-width="1.5"/>
+  <polygon points="220,150 280,125 325,150 330,195 295,225 245,215 210,180" fill="url(#crystal1)" stroke="#7a2a1a" stroke-width="1.5"/>
+  <polygon points="155,220 210,200 260,220 270,275 230,295 175,290 145,260" fill="url(#crystal2)" stroke="#7a2a1a" stroke-width="1.5"/>
+  <!-- Highlights on crystals -->
+  <polygon points="135,170 165,145 175,175 155,195" fill="#fff" opacity="0.45"/>
+  <polygon points="240,160 270,140 285,170 260,185" fill="#fff" opacity="0.45"/>
+  <polygon points="170,225 200,210 210,240 185,255" fill="#fff" opacity="0.4"/>
+  <!-- Sparkles -->
+  <g fill="#fff" opacity="0.85">
+    <circle cx="170" cy="160" r="1.5"/>
+    <circle cx="265" cy="155" r="1.5"/>
+    <circle cx="200" cy="225" r="1.2"/>
+    <circle cx="100" cy="240" r="1"/>
+    <circle cx="320" cy="240" r="1"/>
+    <circle cx="240" cy="285" r="1"/>
+  </g>
+  <!-- Top text overlay area is darker for readability if needed -->
+  <ellipse cx="200" cy="60" rx="180" ry="40" fill="#5a2818" opacity="0.3"/>
+</svg>
